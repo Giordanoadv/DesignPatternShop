@@ -18,7 +18,7 @@ public class EmAnalise extends SituacaOrcamento {
 
 
     public void reprovar (Orcamento orcamento){
-        orcamento.setSitucacao(new Reprovado());
+        orcamento.setSituacao(new Reprovado());
     }
 
 
